@@ -19,6 +19,21 @@ Desenvolvedora full stack, focada em **aplicações mobile e web com React Nativ
 
 857 commits em 13 repositórios privados no Azure DevOps (espelhados no gráfico de contribuições abaixo).
 
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=jessica-meggiato&theme=github-dark-blue&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jessica-meggiato&theme=github-compact&hide_border=true&area=true" alt="Gráfico de atividade" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jessica-meggiato/jessica-meggiato/output/github-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/jessica-meggiato/jessica-meggiato/output/github-snake.svg" alt="Cobrinha comendo o gráfico de contribuições" />
+  </picture>
+</p>
+
 #### 📫 Contato
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jessica-meggiato/)
