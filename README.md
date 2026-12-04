@@ -15,9 +15,9 @@ Full stack developer focused on **mobile and web apps with React Native/Expo** a
   <img src="https://skillicons.dev/icons?i=ts,react,nodejs,express,prisma,postgres,azure,tailwind,redux,python,fastapi,git&perline=12" alt="Tech stack" />
 </p>
 
-#### 📈 2026
+#### 📈 Activity
 
-857 commits across 13 private Azure DevOps repositories (mirrored in the contribution graph below).
+1,360 commits across 23 private Azure DevOps repositories since 2022 (mirrored in the contribution graph below).
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=jessica-meggiato&theme=github-dark-blue&hide_border=true" alt="Contribution streak" />
