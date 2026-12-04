@@ -20,7 +20,7 @@ async function fetchDays(user) {
     .map((d) => ({ date: d.date, count: d.contributionCount }));
 }
 
-const MONTHS = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
 function render(days) {
   const weeks = [];
@@ -58,7 +58,7 @@ function render(days) {
   const best = weeks.reduce((a, b) => (b.count > a.count ? b : a));
   const bi = weeks.indexOf(best);
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Contribuições por semana: ${total} no último ano">
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Weekly contributions: ${total} in the last year">
 <style>
   .bg{fill:#0d1117} .title{font:600 16px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#e6edf3}
   .sub{font:12px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#8b949e}
@@ -69,8 +69,8 @@ function render(days) {
   <stop offset="0" stop-color="#3fb950" stop-opacity=".35"/><stop offset="1" stop-color="#3fb950" stop-opacity="0"/>
 </linearGradient></defs>
 <rect class="bg" width="${W}" height="${H}" rx="8"/>
-<text x="${L - 24}" y="28" class="title">Contribuições por semana</text>
-<text x="${W - R}" y="28" class="sub" text-anchor="end">${total} no último ano</text>
+<text x="${L - 24}" y="28" class="title">Weekly contributions</text>
+<text x="${W - R}" y="28" class="sub" text-anchor="end">${total} in the last year</text>
 ${grid}
 <path d="${area}" fill="url(#g)"/>
 <path d="${line}" class="line"/>
