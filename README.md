@@ -27,13 +27,6 @@ Full stack developer focused on **mobile and web apps with React Native/Expo** a
   <img src="https://raw.githubusercontent.com/jessica-meggiato/jessica-meggiato/output/activity.svg" alt="Activity graph" />
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jessica-meggiato/jessica-meggiato/output/github-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/jessica-meggiato/jessica-meggiato/output/github-snake.svg" alt="Snake eating the contribution graph" />
-  </picture>
-</p>
-
 #### 📫 Contact
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jessica-meggiato/)
