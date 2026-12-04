@@ -17,8 +17,8 @@ jobs:
     steps:
       - uses: actions/checkout@v5
 
-      - name: Gráfico de atividade
-        run: node scripts/activity-graph.mjs ${{ github.repository_owner }} dist/activity.svg
+      - name: Gráficos de contribuição
+        run: node scripts/profile-stats.mjs ${{ github.repository_owner }} dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
