@@ -8,7 +8,7 @@ Full stack developer building **web and mobile apps with React, Next.js and Reac
 - 🐍 **Python/FastAPI** APIs with PostgreSQL
 - ☁️ Azure integrations: Blob Storage, Entra ID (SSO/JWT), Service Bus, Communication Services, Cosmos DB and Functions
 - 🧪 Testing with **Jest** and **Cypress**
-- 🚀 CI/CD with **Azure Pipelines** and Docker
+- 🚀 CI/CD with **Azure Pipelines** and Docker, with observability on **New Relic**
 - 📊 Dashboards and reports (ECharts, Excel/PDF export)
 
 #### 🛠️ Tech stack
