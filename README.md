@@ -24,7 +24,7 @@ Desenvolvedora full stack, focada em **aplicações mobile e web com React Nativ
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jessica-meggiato&theme=github-compact&hide_border=true&area=true" alt="Gráfico de atividade" />
+  <img src="https://raw.githubusercontent.com/jessica-meggiato/jessica-meggiato/output/activity.svg" alt="Gráfico de atividade" />
 </p>
 
 <p align="center">

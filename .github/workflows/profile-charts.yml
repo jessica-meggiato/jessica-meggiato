@@ -1,4 +1,4 @@
-name: Gerar cobrinha
+name: Gerar gráficos do perfil
 
 on:
   schedule:
@@ -15,12 +15,19 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - uses: actions/checkout@v4
+
       - uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
+
+      - name: Gráfico de atividade
+        run: node scripts/activity-graph.mjs ${{ github.repository_owner }} dist/activity.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
