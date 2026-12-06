@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="170" viewBox="0 0 840 170" role="img"
+  aria-label="1,389 total contributions, current streak 0 days, longest streak 6 days">
+<style>
+  .big{font:700 30px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#e6edf3} .accent{fill:#3fb950}
+  .label{font:600 14px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#e6edf3} .sub{font:12px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#8b949e}
+</style>
+<rect width="840" height="170" rx="8" fill="#0d1117"/>
+<line x1="280" x2="280" y1="36" y2="134" stroke="#21262d"/>
+<line x1="560" x2="560" y1="36" y2="134" stroke="#21262d"/>
+
+  <text x="140" y="78" text-anchor="middle" class="big">1,389</text>
+  <text x="140" y="108" text-anchor="middle" class="label">Total contributions</text>
+  <text x="140" y="132" text-anchor="middle" class="sub">Since Dec 7, 2021</text>
+
+  <text x="420" y="78" text-anchor="middle" class="big accent">0 days</text>
+  <text x="420" y="108" text-anchor="middle" class="label">Current streak</text>
+  <text x="420" y="132" text-anchor="middle" class="sub">—</text>
+
+  <text x="700" y="78" text-anchor="middle" class="big">6 days</text>
+  <text x="700" y="108" text-anchor="middle" class="label">Longest streak</text>
+  <text x="700" y="132" text-anchor="middle" class="sub">Aug 16, 2026 – Aug 21, 2026</text>
+</svg>
