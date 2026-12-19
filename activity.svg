@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="260" viewBox="0 0 840 260" role="img"
+  aria-label="Monthly contributions: 1,389 since 2021">
+<style>
+  .title{font:600 16px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#e6edf3} .sub{font:12px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#8b949e} .axis{font:11px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#8b949e}
+</style>
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#3fb950" stop-opacity=".35"/><stop offset="1" stop-color="#3fb950" stop-opacity="0"/>
+</linearGradient></defs>
+<rect width="840" height="260" rx="8" fill="#0d1117"/>
+<text x="20" y="28" class="title">Monthly contributions</text>
+<text x="820" y="28" class="sub" text-anchor="end">1,389 since 2021</text>
+<line x1="44" x2="820" y1="224.0" y2="224.0" stroke="#21262d"/><text x="36" y="224.0" class="axis" text-anchor="end" dominant-baseline="middle">0</text><line x1="44" x2="820" y1="182.0" y2="182.0" stroke="#21262d"/><text x="36" y="182.0" class="axis" text-anchor="end" dominant-baseline="middle">40</text><line x1="44" x2="820" y1="140.0" y2="140.0" stroke="#21262d"/><text x="36" y="140.0" class="axis" text-anchor="end" dominant-baseline="middle">80</text><line x1="44" x2="820" y1="98.0" y2="98.0" stroke="#21262d"/><text x="36" y="98.0" class="axis" text-anchor="end" dominant-baseline="middle">120</text><line x1="44" x2="820" y1="56.0" y2="56.0" stroke="#21262d"/><text x="36" y="56.0" class="axis" text-anchor="end" dominant-baseline="middle">160</text>
+<path d="M44.0,222.9L56.9,224.0L69.9,224.0L82.8,224.0L95.7,224.0L108.7,221.9L121.6,211.4L134.5,224.0L147.5,224.0L160.4,222.9L173.3,224.0L186.3,222.9L199.2,224.0L212.1,224.0L225.1,221.9L238.0,217.7L250.9,206.2L263.9,215.6L276.8,215.6L289.7,217.7L302.7,211.4L315.6,215.6L328.5,199.8L341.5,218.8L354.4,203.0L367.3,215.6L380.3,219.8L393.2,210.3L406.1,207.2L419.1,218.8L432.0,212.4L444.9,214.6L457.9,193.6L470.8,209.3L483.7,217.7L496.7,205.1L509.6,211.4L522.5,200.9L535.5,205.1L548.4,213.5L561.3,212.4L574.3,216.7L587.2,216.7L600.1,211.4L613.1,215.6L626.0,205.1L638.9,203.0L651.9,197.8L664.8,189.3L677.7,180.9L690.7,184.1L703.6,91.7L716.5,108.5L729.5,94.8L742.4,147.4L755.3,150.5L768.3,115.8L781.2,70.7L794.1,170.4L807.1,205.1L820.0,200.9L820.0,224L44,224Z" fill="url(#g)"/>
+<path d="M44.0,222.9L56.9,224.0L69.9,224.0L82.8,224.0L95.7,224.0L108.7,221.9L121.6,211.4L134.5,224.0L147.5,224.0L160.4,222.9L173.3,224.0L186.3,222.9L199.2,224.0L212.1,224.0L225.1,221.9L238.0,217.7L250.9,206.2L263.9,215.6L276.8,215.6L289.7,217.7L302.7,211.4L315.6,215.6L328.5,199.8L341.5,218.8L354.4,203.0L367.3,215.6L380.3,219.8L393.2,210.3L406.1,207.2L419.1,218.8L432.0,212.4L444.9,214.6L457.9,193.6L470.8,209.3L483.7,217.7L496.7,205.1L509.6,211.4L522.5,200.9L535.5,205.1L548.4,213.5L561.3,212.4L574.3,216.7L587.2,216.7L600.1,211.4L613.1,215.6L626.0,205.1L638.9,203.0L651.9,197.8L664.8,189.3L677.7,180.9L690.7,184.1L703.6,91.7L716.5,108.5L729.5,94.8L742.4,147.4L755.3,150.5L768.3,115.8L781.2,70.7L794.1,170.4L807.1,205.1L820.0,200.9" fill="none" stroke="#3fb950" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="781.2" cy="70.7" r="4" fill="#3fb950" stroke="#0d1117" stroke-width="2"/>
+<text x="773.2" y="66.7" class="sub" text-anchor="end">Sep 2026: 146</text>
+<text x="44.0" y="248" class="axis" text-anchor="start">2021</text><text x="56.9" y="248" class="axis" text-anchor="middle">2022</text><text x="212.1" y="248" class="axis" text-anchor="middle">2023</text><text x="367.3" y="248" class="axis" text-anchor="middle">2024</text><text x="522.5" y="248" class="axis" text-anchor="middle">2025</text><text x="677.7" y="248" class="axis" text-anchor="middle">2026</text>
+</svg>
